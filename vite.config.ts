@@ -9,4 +9,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [vue(), tailwindcss()],
+  base: '/penetration-calculator/'
 })
