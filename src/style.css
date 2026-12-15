@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-wows: "WoWSFont", "Bahnschrift", "DIN Alternate", "Roboto", "Arial Narrow", sans-serif;
+}
+
+@layer components {
+  .main-text {
+    @apply text-white font-wows text-shadow-slate-800 text-shadow-md
+  }
+}
+
+@font-face {
+  font-family: "WoWSFont";
+  src: url("./fonts/ALSWagon_Display_Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
